@@ -1,5 +1,8 @@
 # Miroslav Němeček    
 
+Web: http://panda38.sweb.cz/ http://mnsoft.wz.cz/  
+Nick: Panda38 
+
 ## Články, rozhovory
 
 [[Interview]] s Miroslavem Němečkem.
