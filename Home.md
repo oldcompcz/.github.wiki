@@ -1,3 +1,3 @@
 ## Lidé od poèítaèù
 
-* [Miroslav Nìmeèek](/nemecek/Home.md)
+* [Miroslav Nìmeèek](Nemecek.md)
