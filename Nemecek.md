@@ -5,7 +5,7 @@ Nick: Panda38
 
 ## Články, rozhovory
 
-[[Interview]] s Miroslavem Němečkem.
+[[Interview|InterviewNemecek]] s Miroslavem Němečkem.
 
 ## Texty Miroslava Němečka
 
