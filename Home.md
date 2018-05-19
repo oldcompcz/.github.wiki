@@ -1,3 +1,3 @@
-## Lidé od poèítaèù
+## LidÃ© od poÄÃ­taÄÅ¯
 
-* [Miroslav Nìmeèek](Nemecek.md)
+* [[Miroslav NÄ›meÄek|Nemecek]]
