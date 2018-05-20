@@ -9,7 +9,8 @@ Web: [Wikipedia](https://cs.wikipedia.org/wiki/Ladislav_Zaj%C3%AD%C4%8Dek)
 
 ## Články, rozhovory
 
-[[Interview|InterviewElzet]] s Ladislavem Zajíčkem.
+* [[Interview|InterviewElzet]] s Ladislavem Zajíčkem.
+* Článek [[Ladislav Zajíček - Elzet|ArticleElzet]] vydaný k úmrtí Elzeta.
 
 ## Tvorba
 
