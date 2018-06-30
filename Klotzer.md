@@ -12,4 +12,4 @@ S novou generací počítačů (tehdy 8bit) a s novými vývojovými nástroji (
 
 ## Tvorba
 
-* [PC FAND](https://github.com/alisoss/pcfand) je původní české prostředí pro vývoj databázových aplikací v prostředí DOS z dílny firmy ALIS Česká Lípa. 
+* [PC FAND](https://github.com/oldcompcz/pcfand/wiki) je původní české prostředí pro vývoj databázových aplikací v prostředí DOS z dílny firmy ALIS Česká Lípa. 
