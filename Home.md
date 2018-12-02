@@ -1,4 +1,4 @@
-## Lidé od počítačů na které by se nemělo nikdy zapomenout
+## Lidé od počítačů na které by se nemělo zapomenout
 
 * [[Gert Klötzer|Klotzer]]
 * [[Miroslav Němeček|Nemecek]]
